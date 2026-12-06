@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">اسی پارکی</string>
+    <string name="nav_parking">جایگاه‌ها</string>
+    <string name="nav_reports">گزارش روزانه</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="status_available">خالی</string>
+    <string name="status_occupied">پارک‌شده</string>
+    <string name="status_reserved">رزرو</string>
+    <string name="status_all">همه</string>
+    <string name="search_hint">جستجوی پلاک یا شماره جایگاه...</string>
+    <string name="quick_entry">ورود سریع</string>
+    <string name="currency_toman">تومان</string>
+    <string name="spot_prefix">جایگاه</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "اسی پارکی",
+  "description": "مدیریت آفلاین ۳۰ جایگاه پارکینگ، ثبت پلاک ایرانی، محاسبه خودکار تعرفه ساعتی و روزانه و گزارش‌گیری روزانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
